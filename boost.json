@@ -1,0 +1,33 @@
+{
+    "agents": [
+        "copilot"
+    ],
+    "cloud": false,
+    "guidelines": true,
+    "mcp": true,
+    "nightwatch": false,
+    "packages": [
+        "filament/filament",
+        "spatie/laravel-translatable"
+    ],
+    "sail": true,
+    "skills": [
+        "ai-sdk-development",
+        "laravel-best-practices",
+        "configuring-horizon",
+        "pulse-development",
+        "livewire-development",
+        "pest-testing",
+        "tailwindcss-development",
+        "translatable-development",
+        "design-taste-frontend",
+        "humanizer",
+        "impeccable",
+        "karpathy-guidelines",
+        "vitest",
+        "vue",
+        "vue-best-practices",
+        "vue-router-best-practices",
+        "vue-testing-best-practices"
+    ]
+}
